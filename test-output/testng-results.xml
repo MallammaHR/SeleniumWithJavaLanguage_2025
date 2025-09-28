@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-27T22:59:30 CST" name="MyTestSuite" finished-at="2025-09-27T22:59:37 CST" duration-ms="6989">
+    <groups>
+    </groups>
+    <test started-at="2025-09-27T22:59:30 CST" name="MyTests" finished-at="2025-09-27T22:59:37 CST" duration-ms="6989">
+      <class name="com.myapp.tests.ChromeLaunchWithWDM">
+        <test-method signature="launchChrome()[pri:0, instance:com.myapp.tests.ChromeLaunchWithWDM@7b2bbc3]" started-at="2025-09-27T22:59:30 CST" name="launchChrome" finished-at="2025-09-27T22:59:37 CST" duration-ms="6919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchChrome -->
+      </class> <!-- com.myapp.tests.ChromeLaunchWithWDM -->
+    </test> <!-- MyTests -->
+  </suite> <!-- MyTestSuite -->
+</testng-results>
